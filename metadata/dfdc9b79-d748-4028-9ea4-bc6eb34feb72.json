@@ -1,0 +1,46 @@
+{
+  "name": "Test Setver Coin",
+  "symbol": "TIP",
+  "description": "For servers",
+  "image": "https://raw.githubusercontent.com/Kinggrant85/tokenanvil-metadata/main/images/dfdc9b79-d748-4028-9ea4-bc6eb34feb72.png",
+  "decimals": 9,
+  "supply": 1000000000,
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Community"
+    },
+    {
+      "trait_type": "Network",
+      "value": "devnet"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Community"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Servers"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "waiters"
+    },
+    {
+      "trait_type": "Mint Authority",
+      "value": "Revoked after initial mint"
+    },
+    {
+      "trait_type": "Freeze Authority",
+      "value": "Disabled at launch"
+    },
+    {
+      "trait_type": "Creator Social Metadata",
+      "value": "Included"
+    }
+  ],
+  "extensions": {
+    "token_page_requested": false,
+    "immutable_metadata_requested": false
+  }
+}
