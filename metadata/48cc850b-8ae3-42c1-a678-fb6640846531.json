@@ -1,0 +1,42 @@
+{
+  "name": "Burnashev Bank",
+  "symbol": "BB",
+  "description": "BURNASHEV BANK\n\nБанк, созданный ради будущего человечества.\n\nBurnashev Bank — это больше, чем финансовая организация. Это идея нового мира, в котором деньги становятся не инструментом власти, а инструментом развития, возможностей и помощи людям.\n\nНаша главная цель — сделать финансовые возможности доступными каждому человеку, независимо от его страны, происхождения, социального положения или уровня достатка.\n\nМы развиваем Burnashev Bank, чтобы построить международную финансовую систему, которая будет работать на благо людей по всему миру.",
+  "image": "https://raw.githubusercontent.com/Kinggrant85/tokenanvil-metadata/main/images/48cc850b-8ae3-42c1-a678-fb6640846531.jpg",
+  "decimals": 5,
+  "supply": 1000000000,
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Utility"
+    },
+    {
+      "trait_type": "Network",
+      "value": "mainnet"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Сообщество"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Награды."
+    },
+    {
+      "trait_type": "Mint Authority",
+      "value": "Revoked after initial mint"
+    },
+    {
+      "trait_type": "Freeze Authority",
+      "value": "Disabled at launch"
+    },
+    {
+      "trait_type": "Creator Social Metadata",
+      "value": "Included"
+    }
+  ],
+  "extensions": {
+    "token_page_requested": false,
+    "immutable_metadata_requested": false
+  }
+}
