@@ -1,0 +1,38 @@
+{
+  "name": "Moonx",
+  "symbol": "MOONX",
+  "description": "Token que e revolucionário",
+  "image": "https://raw.githubusercontent.com/Kinggrant85/tokenanvil-metadata/main/images/25902aff-ca54-4f69-940e-e49452558b71.png",
+  "decimals": 9,
+  "supply": 1000000000,
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Meme"
+    },
+    {
+      "trait_type": "Network",
+      "value": "devnet"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Meme"
+    },
+    {
+      "trait_type": "Mint Authority",
+      "value": "Wallet controlled"
+    },
+    {
+      "trait_type": "Freeze Authority",
+      "value": "Wallet controlled"
+    },
+    {
+      "trait_type": "Creator Social Metadata",
+      "value": "Included"
+    }
+  ],
+  "extensions": {
+    "token_page_requested": false,
+    "immutable_metadata_requested": false
+  }
+}
