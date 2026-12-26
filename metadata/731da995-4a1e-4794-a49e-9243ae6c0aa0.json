@@ -1,0 +1,38 @@
+{
+  "name": "Moonx",
+  "symbol": "MOONX",
+  "description": "Token meme coni revolucionário que e rastreador no dólar",
+  "image": "https://raw.githubusercontent.com/Kinggrant85/tokenanvil-metadata/main/images/731da995-4a1e-4794-a49e-9243ae6c0aa0.png",
+  "decimals": 9,
+  "supply": 1000000000,
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Meme"
+    },
+    {
+      "trait_type": "Network",
+      "value": "devnet"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Meme coni"
+    },
+    {
+      "trait_type": "Mint Authority",
+      "value": "Revoked after initial mint"
+    },
+    {
+      "trait_type": "Freeze Authority",
+      "value": "Disabled at launch"
+    },
+    {
+      "trait_type": "Creator Social Metadata",
+      "value": "Included"
+    }
+  ],
+  "extensions": {
+    "token_page_requested": false,
+    "immutable_metadata_requested": false
+  }
+}
