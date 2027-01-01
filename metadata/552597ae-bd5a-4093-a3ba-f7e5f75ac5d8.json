@@ -1,0 +1,74 @@
+{
+  "name": "ÉMERAUDE",
+  "symbol": "EMRD",
+  "description": "ÉMERAUDE (EMRD) is a digital protocol inspired by the rarity, elegance and distinction of the emerald. Its vision is to advance secure digital payments while exploring a range of blockchain-based utilities, including digital transactions, creator economy applications, membership and access, and ecosystem rewards.",
+  "image": "https://salmon-fashionable-rodent-213.mypinata.cloud/ipfs/bafybeibagwoylt2llqdlnabxyyuhbgwqaxbfzzgnn5vgzhjsik3taslowa",
+  "decimals": 9,
+  "supply": 20000000,
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Utility"
+    },
+    {
+      "trait_type": "Network",
+      "value": "mainnet"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Blockchain"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Digital Payments"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Utility"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Web3"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Ecosystem"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Membership"
+    },
+    {
+      "trait_type": "Tag",
+      "value": "Digital Transactions"
+    },
+    {
+      "trait_type": "Mint Authority",
+      "value": "Revoked after initial mint"
+    },
+    {
+      "trait_type": "Freeze Authority",
+      "value": "Disabled at launch"
+    },
+    {
+      "trait_type": "Creator Social Metadata",
+      "value": "Included"
+    }
+  ],
+  "external_url": "https://linktr.ee/EmeraudeProtocol",
+  "extensions": {
+    "website": "https://linktr.ee/EmeraudeProtocol",
+    "twitter": "https://x.com/EmeraudeEMRD",
+    "telegram": "https://t.me/EmeraudeProtocol",
+    "github": "https://github.com/EMRDx",
+    "instagram": "https://instagram.com/EmeraudeProtocol",
+    "facebook": "https://facebook.com/EmeraudeProtocol",
+    "cover_image": "https://salmon-fashionable-rodent-213.mypinata.cloud/ipfs/bafybeihdyx2yu3x24yi7j5ghya2q6x45fsevf23ny53r6ogwme2oqwtqgq",
+    "token_page_requested": false,
+    "immutable_metadata_requested": false
+  }
+}
